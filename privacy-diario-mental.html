@@ -32,7 +32,7 @@
 
   <h1>Política de Privacidad</h1>
   <p class="meta"><strong>Diario para Personas que Piensan Demasiado</strong> (“Diario Mental”)<br>
-  Paquete: <code>com.diariomental.app</code> · Última actualización: 23 de julio de 2026</p>
+  Paquete: <code>com.diariomental.app</code> · Última actualización: 19 de diciembre de 2026</p>
   <p class="meta">Responsable: Didier Molina — DiMo Software · Contacto:
   <a href="mailto:didimol1227@gmail.com">didimol1227@gmail.com</a></p>
 
@@ -41,11 +41,26 @@
 
   <h2>1. Datos que se quedan en tu dispositivo</h2>
   <p>Todo lo que escribes —entradas del diario, respuestas guiadas, estado de ánimo,
-  registros de ansiedad, hábitos, gratitud, tu plan de seguridad y tus listas— se
-  almacena <strong>únicamente en tu dispositivo</strong>, en una base de datos
-  <strong>cifrada (SQLCipher)</strong>. Estos datos <strong>no se envían a ningún
-  servidor</strong>, no se comparten y no son accesibles para el desarrollador. Los
-  respaldos que crees son archivos locales que solo tú decides compartir.</p>
+  registros de ansiedad, hábitos, gratitud, tu plan de seguridad, tus listas y lo que
+  escribes en la sección <strong>Apego y pareja</strong> (registros, borradores de mensajes
+  no enviados y frases de seguridad)— se almacena <strong>únicamente en tu
+  dispositivo</strong>. Estos datos <strong>no se envían a ningún servidor</strong>, no se
+  comparten y no son accesibles para el desarrollador.</p>
+  <ul>
+    <li>Normalmente la base de datos está <strong>cifrada (SQLCipher)</strong>. En algunos
+      teléfonos el cifrado no puede funcionar; entonces, para no perder tus datos, la app
+      usa una base <strong>sin cifrar</strong> en su espacio privado y te lo avisa.</li>
+    <li>Algunos ajustes y tu plan de seguridad se guardan en el espacio privado de la app
+      <strong>sin cifrar</strong>.</li>
+    <li>Los <strong>respaldos</strong> son archivos locales <strong>sin cifrar</strong> que
+      solo tú decides guardar o compartir.</li>
+    <li>Lo que marcas en el <strong>filtro de seguridad</strong> de Apego no se guarda.</li>
+    <li>Los recordatorios de Apego muestran solo un texto neutro («Tienes un recordatorio»)
+      en la pantalla bloqueada.</li>
+  </ul>
+  <p>Si alguien puede usar tu teléfono, te recomendamos activar el bloqueo con PIN.
+  Dentro de la sección Apego no se muestran anuncios, y la analítica registra sus
+  pantallas con un único nombre genérico, sin lo que escribes o marcas.</p>
 
   <h2>2. Datos que se procesan en línea (servicios de terceros)</h2>
   <p>Para mantener y mejorar la app usamos servicios de Google y de RevenueCat. El
@@ -70,7 +85,8 @@
 
   <h2>4. Permisos</h2>
   <ul>
-    <li><strong>Notificaciones:</strong> recordatorios locales de escritura.</li>
+    <li><strong>Notificaciones:</strong> recordatorios locales de escritura y, si los pides,
+      recordatorios de Apego.</li>
     <li><strong>Biometría:</strong> desbloqueo opcional de la app.</li>
     <li><strong>Identificador de publicidad:</strong> anuncios de AdMob.</li>
     <li><strong>Internet:</strong> requerido por Analytics, Crashlytics, anuncios y compras.</li>
@@ -84,7 +100,9 @@
 
   <h2>6. Tus opciones</h2>
   <ul>
-    <li><strong>Eliminar tus datos:</strong> Configuración → “Eliminar todos los datos”.</li>
+    <li><strong>Eliminar tus datos:</strong> Configuración → “Eliminar todos los datos”
+      (incluye Apego y sus recordatorios). En Apego también puedes borrar cada registro o
+      borrador.</li>
     <li><strong>Identificador de publicidad:</strong> puedes restablecerlo o limitar el
       seguimiento desde los ajustes de Android (Google → Anuncios).</li>
     <li><strong>Suscripción:</strong> se gestiona y cancela desde Google Play.</li>
@@ -101,8 +119,9 @@
   urgencia, contacta a los servicios de emergencia locales o a un profesional habilitado.</div>
 
   <h2>9. Seguridad</h2>
-  <p>La base de datos local se cifra con SQLCipher y su clave se guarda en el almacén
-  seguro del sistema (Android Keystore). No vendemos tus datos.</p>
+  <p>La base de datos local se cifra con SQLCipher cuando el teléfono lo permite, y su
+  clave se guarda en el almacén seguro del sistema (Android Keystore). No vendemos tus
+  datos.</p>
 
   <h2>10. Cambios y contacto</h2>
   <p>Publicaremos cualquier cambio en esta misma página, actualizando la fecha. Para
@@ -113,15 +132,31 @@
   <span class="lang">English version</span>
   <h1>Privacy Policy</h1>
   <p class="meta"><strong>Diario para Personas que Piensan Demasiado</strong> (“Diario Mental”)<br>
-  Package: <code>com.diariomental.app</code> · Last updated: July 23, 2026<br>
+  Package: <code>com.diariomental.app</code> · Last updated: December 19, 2026<br>
   Controller: Didier Molina — DiMo Software ·
   <a href="mailto:didimol1227@gmail.com">didimol1227@gmail.com</a></p>
 
   <h2>1. Data that stays on your device</h2>
   <p>Everything you write —journal entries, guided answers, mood, anxiety logs, habits,
-  gratitude, your safety plan and lists— is stored <strong>only on your device</strong> in
-  an <strong>encrypted database (SQLCipher)</strong>. This data is <strong>never uploaded</strong>,
-  never shared, and not accessible to the developer.</p>
+  gratitude, your safety plan, lists and what you write in the <strong>Attachment &amp;
+  relationships</strong> section (logs, unsent message drafts and safety phrases)— is stored
+  <strong>only on your device</strong>. This data is <strong>never uploaded</strong>, never
+  shared, and not accessible to the developer.</p>
+  <ul>
+    <li>Normally the database is <strong>encrypted (SQLCipher)</strong>. On some phones
+      encryption cannot work; then, so you don’t lose your data, the app uses an
+      <strong>unencrypted</strong> database in its private storage and tells you so.</li>
+    <li>Some settings and your safety plan are stored in the app’s private storage
+      <strong>unencrypted</strong>.</li>
+    <li><strong>Backups</strong> are local <strong>unencrypted</strong> files that only you
+      decide to keep or share.</li>
+    <li>What you tick in the Attachment <strong>safety check</strong> is not saved.</li>
+    <li>Attachment reminders show only neutral text (“You have a reminder”) on the lock
+      screen.</li>
+  </ul>
+  <p>If someone else can use your phone, we recommend turning on the PIN lock. No ads are
+  shown inside the Attachment section, and analytics logs its screens under one generic
+  name, without what you write or tick.</p>
 
   <h2>2. Data processed online (third parties)</h2>
   <p>We use Google and RevenueCat services to run the app. <strong>Your journal content is
@@ -141,7 +176,8 @@
 
   <h2>4. Permissions</h2>
   <ul>
-    <li><strong>Notifications:</strong> local writing reminders.</li>
+    <li><strong>Notifications:</strong> local writing reminders and, if you ask for them,
+      Attachment reminders.</li>
     <li><strong>Biometrics:</strong> optional app unlock.</li>
     <li><strong>Advertising ID:</strong> AdMob ads.</li>
     <li><strong>Internet:</strong> required by Analytics, Crashlytics, ads and purchases.</li>
@@ -153,7 +189,8 @@
 
   <h2>6. Your choices</h2>
   <ul>
-    <li><strong>Delete your data:</strong> Settings → “Delete all data”.</li>
+    <li><strong>Delete your data:</strong> Settings → “Delete all data” (includes
+      Attachment data and reminders). You can also delete each Attachment log or draft.</li>
     <li><strong>Advertising ID:</strong> reset or limit tracking in Android settings.</li>
     <li><strong>Subscription:</strong> managed and cancelled via Google Play.</li>
   </ul>
@@ -169,8 +206,8 @@
   professional.</div>
 
   <h2>9. Security</h2>
-  <p>The local database is encrypted with SQLCipher; its key is stored in the system secure
-  store (Android Keystore). We do not sell your data.</p>
+  <p>The local database is encrypted with SQLCipher when the phone supports it; its key is
+  stored in the system secure store (Android Keystore). We do not sell your data.</p>
 
   <h2>10. Changes &amp; contact</h2>
   <p>Any changes will be posted on this page with an updated date. Questions:
